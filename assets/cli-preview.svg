@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" width="920" height="620" fill="none">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="920" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0c12"/>
+      <stop offset="100%" stop-color="#11121c"/>
+    </linearGradient>
+    <linearGradient id="titleBg" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161722"/>
+      <stop offset="100%" stop-color="#1a1b28"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Terminal Window -->
+  <rect x="1" y="1" width="918" height="618" rx="14" fill="url(#winBg)" stroke="#27293a" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <path d="M1 15 C1 7.268 7.268 1 15 1 H905 C912.732 1 919 7.268 919 15 V42 H1 Z" fill="url(#titleBg)"/>
+  <line x1="1" y1="42" x2="919" y2="42" stroke="#27293a" stroke-width="1"/>
+
+  <!-- Window dots -->
+  <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="22" r="6" fill="#27c93f"/>
+
+  <!-- Window Title -->
+  <text x="460" y="26" text-anchor="middle" fill="#9898a6" font-family="JetBrains Mono, Cascadia Code, Consolas, monospace" font-size="12.5" font-weight="600">TİER DELETE — node tier_delete.js</text>
+
+  <!-- Terminal Content -->
+  <g font-family="JetBrains Mono, Cascadia Code, Consolas, monospace" font-size="13.5" xml:space="preserve">
+    <!-- Red ASCII Banner -->
+    <g fill="#ff5c72" font-weight="600">
+      <text x="34" y="76">  ╔════════════════════════════════════════════════════╗</text>
+      <text x="34" y="96">  ║            ████████╗██╗███████╗██████╗             ║</text>
+      <text x="34" y="116">  ║            ╚══██╔══╝██║██╔════╝██╔══██╗            ║</text>
+      <text x="34" y="136">  ║               ██║   ██║█████╗  ██████╔╝            ║</text>
+      <text x="34" y="156">  ║               ██║   ██║██╔══╝  ██╔══██╗            ║</text>
+      <text x="34" y="176">  ║               ██║   ██║███████╗██║  ██║            ║</text>
+      <text x="34" y="196">  ║               ╚═╝   ╚═╝╚══════╝╚═╝  ╚═╝            ║</text>
+      <text x="34" y="216">  ║              D E L E T E  ·  Discord DM Cleaner    ║</text>
+      <text x="34" y="236">  ╚════════════════════════════════════════════════════╝</text>
+    </g>
+
+    <!-- Token & Target Input -->
+    <text x="34" y="274" fill="#56d4dd">  [&gt;] Token: <tspan fill="#5f5f6e">••••••••••••••••••••••••••••••••••••••••</tspan></text>
+    <text x="34" y="298" fill="#f2c94c">  [*] Validating token...</text>
+    <text x="34" y="322" fill="#3ddc97">  [✓] Authenticated: jalixreal#0 (622578183606108161)</text>
+
+    <text x="34" y="354" fill="#56d4dd">  [&gt;] Target User ID: <tspan fill="#ececf1">104928374650192837</tspan></text>
+    <text x="34" y="378" fill="#3ddc97">  [✓] DM channel found: example_user#0</text>
+
+    <!-- Scan & Confirm -->
+    <text x="34" y="408" fill="#56d4dd">  [*] Scanned: 412 | Messages to delete: 128</text>
+    <text x="34" y="432" fill="#f2c94c">  [?] 128 messages will be deleted. Confirm? (e/h): <tspan fill="#ececf1">e</tspan></text>
+
+    <!-- Progress -->
+    <text x="34" y="462" fill="#3ddc97">  [✓] Deleted: 128/128  <tspan fill="#5f5f6e">|</tspan>  <tspan fill="#ff5c72">Failed: 0</tspan>  <tspan fill="#9898a6">(auto rate-limit handled)</tspan></text>
+
+    <!-- Summary Box -->
+    <g fill="#ececf1">
+      <text x="34" y="498">  ╔════════════════════════════════════════╗</text>
+      <text x="34" y="518">  ║             COMPLETED                  ║</text>
+      <text x="34" y="538">  ╠════════════════════════════════════════╣</text>
+      <text x="34" y="558">  ║  <tspan fill="#3ddc97">Deleted  : 128</tspan>                        ║</text>
+      <text x="34" y="578">  ║  <tspan fill="#ff5c72">Failed   : 0</tspan>                          ║</text>
+      <text x="34" y="598">  ╚════════════════════════════════════════╝</text>
+    </g>
+  </g>
+</svg>
