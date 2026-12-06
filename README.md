@@ -3,8 +3,16 @@
 A lightweight **Node.js** and **Python** CLI utility to scan and bulk-delete your own messages in a Discord Direct Message (DM) conversation, with automatic rate-limit handling and confirmation prompts.
 
 > [!WARNING]
-> **Disclaimer — Educational & Personal Cleanup Use Only**  
+> **Disclaimer — Educational & Personal Cleanup Use Only**
 > Automating a Discord user account ("self-botting") violates [Discord's Terms of Service](https://discord.com/terms) and may result in account restrictions or termination. This repository is provided strictly for educational purposes and personal data cleanup. **Use at your own risk** — the author assumes no responsibility or liability for any consequences resulting from its use.
+
+---
+
+## Preview
+
+<div align="center">
+  <img src="./assets/cli-preview.svg" alt="TİER DELETE CLI Preview" width="90%" />
+</div>
 
 ---
 
