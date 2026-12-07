@@ -1,68 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" width="920" height="620" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630">
   <defs>
-    <linearGradient id="winBg" x1="0" y1="0" x2="920" y2="620" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b0c12"/>
-      <stop offset="100%" stop-color="#11121c"/>
+      <stop offset="50%" stop-color="#12101f"/>
+      <stop offset="100%" stop-color="#0b0c12"/>
     </linearGradient>
-    <linearGradient id="titleBg" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#161722"/>
-      <stop offset="100%" stop-color="#1a1b28"/>
+    <radialGradient id="purpleGlow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
     </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="112%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
   </defs>
 
-  <!-- Terminal Window -->
-  <rect x="1" y="1" width="918" height="618" rx="14" fill="url(#winBg)" stroke="#27293a" stroke-width="1.5"/>
+  <rect width="960" height="630" rx="14" fill="url(#bgGrad)"/>
+  <rect width="960" height="630" rx="14" fill="url(#purpleGlow)"/>
 
-  <!-- Title Bar -->
-  <path d="M1 15 C1 7.268 7.268 1 15 1 H905 C912.732 1 919 7.268 919 15 V42 H1 Z" fill="url(#titleBg)"/>
-  <line x1="1" y1="42" x2="919" y2="42" stroke="#27293a" stroke-width="1"/>
+  <g filter="url(#shadow)">
+    <rect x="28" y="24" width="904" height="582" rx="12" fill="#11121c" stroke="#4c3575" stroke-width="1.5"/>
+    <path d="M29 36 a11 11 0 0 1 11 -11 h880 a11 11 0 0 1 11 11 v26 h-902 z" fill="#181928"/>
+    <line x1="29" y1="62" x2="931" y2="62" stroke="#31244d" stroke-width="1"/>
+    <circle cx="52" cy="44" r="6" fill="#ef4444"/>
+    <circle cx="72" cy="44" r="6" fill="#f59e0b"/>
+    <circle cx="92" cy="44" r="6" fill="#22c55e"/>
+    <text x="480" y="48" text-anchor="middle" fill="#94a3b8" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, ui-monospace, monospace" font-size="13">OPİFEX DELETE — node opifex_delete.js</text>
+  </g>
 
-  <!-- Window dots -->
-  <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
-  <circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
-  <circle cx="64" cy="22" r="6" fill="#27c93f"/>
-
-  <!-- Window Title -->
-  <text x="460" y="26" text-anchor="middle" fill="#9898a6" font-family="JetBrains Mono, Cascadia Code, Consolas, monospace" font-size="12.5" font-weight="600">TİER DELETE — node tier_delete.js</text>
-
-  <!-- Terminal Content -->
-  <g font-family="JetBrains Mono, Cascadia Code, Consolas, monospace" font-size="13.5" xml:space="preserve">
-    <!-- Red ASCII Banner -->
-    <g fill="#ff5c72" font-weight="600">
-      <text x="34" y="76">  ╔════════════════════════════════════════════════════╗</text>
-      <text x="34" y="96">  ║            ████████╗██╗███████╗██████╗             ║</text>
-      <text x="34" y="116">  ║            ╚══██╔══╝██║██╔════╝██╔══██╗            ║</text>
-      <text x="34" y="136">  ║               ██║   ██║█████╗  ██████╔╝            ║</text>
-      <text x="34" y="156">  ║               ██║   ██║██╔══╝  ██╔══██╗            ║</text>
-      <text x="34" y="176">  ║               ██║   ██║███████╗██║  ██║            ║</text>
-      <text x="34" y="196">  ║               ╚═╝   ╚═╝╚══════╝╚═╝  ╚═╝            ║</text>
-      <text x="34" y="216">  ║              D E L E T E  ·  Discord DM Cleaner    ║</text>
-      <text x="34" y="236">  ╚════════════════════════════════════════════════════╝</text>
-    </g>
-
-    <!-- Token & Target Input -->
-    <text x="34" y="274" fill="#56d4dd">  [&gt;] Token: <tspan fill="#5f5f6e">••••••••••••••••••••••••••••••••••••••••</tspan></text>
-    <text x="34" y="298" fill="#f2c94c">  [*] Validating token...</text>
-    <text x="34" y="322" fill="#3ddc97">  [✓] Authenticated: jalixreal#0 (622578183606108161)</text>
-
-    <text x="34" y="354" fill="#56d4dd">  [&gt;] Target User ID: <tspan fill="#ececf1">104928374650192837</tspan></text>
-    <text x="34" y="378" fill="#3ddc97">  [✓] DM channel found: example_user#0</text>
-
-    <!-- Scan & Confirm -->
-    <text x="34" y="408" fill="#56d4dd">  [*] Scanned: 412 | Messages to delete: 128</text>
-    <text x="34" y="432" fill="#f2c94c">  [?] 128 messages will be deleted. Confirm? (e/h): <tspan fill="#ececf1">e</tspan></text>
-
-    <!-- Progress -->
-    <text x="34" y="462" fill="#3ddc97">  [✓] Deleted: 128/128  <tspan fill="#5f5f6e">|</tspan>  <tspan fill="#ff5c72">Failed: 0</tspan>  <tspan fill="#9898a6">(auto rate-limit handled)</tspan></text>
-
-    <!-- Summary Box -->
-    <g fill="#ececf1">
-      <text x="34" y="498">  ╔════════════════════════════════════════╗</text>
-      <text x="34" y="518">  ║             COMPLETED                  ║</text>
-      <text x="34" y="538">  ╠════════════════════════════════════════╣</text>
-      <text x="34" y="558">  ║  <tspan fill="#3ddc97">Deleted  : 128</tspan>                        ║</text>
-      <text x="34" y="578">  ║  <tspan fill="#ff5c72">Failed   : 0</tspan>                          ║</text>
-      <text x="34" y="598">  ╚════════════════════════════════════════╝</text>
-    </g>
+  <g font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, ui-monospace, monospace" font-size="13.5" style="white-space: pre;">
+    <text x="54" y="92" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;╔════════════════════════════════════════════════════╗</text>
+    <text x="54" y="109" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="126" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;██████╗&#160;██████╗&#160;██╗███████╗███████╗██╗&#160;&#160;██╗&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="143" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;██╔═══██╗██╔══██╗██║██╔════╝██╔════╝╚██╗██╔╝&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="160" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;██║&#160;&#160;&#160;██║██████╔╝██║█████╗&#160;&#160;█████╗&#160;&#160;&#160;╚███╔╝&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="177" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;██║&#160;&#160;&#160;██║██╔═══╝&#160;██║██╔══╝&#160;&#160;██╔══╝&#160;&#160;&#160;██╔██╗&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="194" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;╚██████╔╝██║&#160;&#160;&#160;&#160;&#160;██║██║&#160;&#160;&#160;&#160;&#160;███████╗██╔╝&#160;██╗&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="211" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;╚═════╝&#160;╚═╝&#160;&#160;&#160;&#160;&#160;╚═╝╚═╝&#160;&#160;&#160;&#160;&#160;╚══════╝╚═╝&#160;&#160;╚═╝&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="228" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="245" fill="#c4b5fd" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;D&#160;E&#160;L&#160;E&#160;T&#160;E&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="262" fill="#e2e8f0" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Discord&#160;DM&#160;Mesaj&#160;Silici&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="279" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="296" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;╚════════════════════════════════════════════════════╝</text>
+    <text x="54" y="326" fill="#38bdf8" style="white-space: pre;">&#160;&#160;[&gt;]&#160;Token:&#160;**************************************************</text>
+    <text x="54" y="348" fill="#facc15" style="white-space: pre;">&#160;&#160;[*]&#160;Token&#160;doğrulanıyor...</text>
+    <text x="54" y="368" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;Giriş&#160;başarılı:&#160;ornek_kullanici#0&#160;(100000000000000001)</text>
+    <text x="54" y="394" fill="#38bdf8" style="white-space: pre;">&#160;&#160;[&gt;]&#160;Hedef&#160;Kullanıcı&#160;ID:&#160;200000000000000002</text>
+    <text x="54" y="414" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;DM&#160;kanalı&#160;bulundu:&#160;hedef_kullanici#0</text>
+    <text x="54" y="440" fill="#facc15" style="white-space: pre;">&#160;&#160;[*]&#160;Mesajlar&#160;taranıyor...</text>
+    <text x="54" y="460" fill="#38bdf8" style="white-space: pre;">&#160;&#160;[*]&#160;Taranan:&#160;420&#160;|&#160;Silinecek:&#160;184</text>
+    <text x="54" y="486" fill="#facc15" style="white-space: pre;">&#160;&#160;[?]&#160;184&#160;mesaj&#160;silinecek.&#160;Onaylıyor&#160;musunuz?&#160;(e/h):&#160;e</text>
+    <text x="54" y="512" fill="#facc15" style="white-space: pre;">&#160;&#160;[*]&#160;184&#160;mesaj&#160;siliniyor...</text>
+    <text x="54" y="532" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;Silindi:&#160;184/184&#160;|&#160;Başarısız:&#160;0</text>
+    <text x="54" y="560" fill="#c4b5fd" style="white-space: pre;">&#160;&#160;╔════════════════════════════════════════╗</text>
+    <text x="54" y="578" fill="#e2e8f0" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;İŞLEM&#160;TAMAMLANDI&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="596" fill="#c4b5fd" style="white-space: pre;">&#160;&#160;╚════════════════════════════════════════╝</text>
   </g>
 </svg>
