@@ -8,6 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 ![Disclaimer](https://img.shields.io/badge/Ama%C3%A7-E%C4%9Fitim%20%26%20Test-8B5CF6?style=for-the-badge)
+[![Opifex](https://img.shields.io/badge/Web-opifex.com.tr-7C3AED?style=for-the-badge)](https://opifex.com.tr/)
 
 </div>
 
@@ -27,7 +28,7 @@
 ## Önizleme
 
 <div align="center">
-  <img src="assets/cli-preview.svg" alt="OPİFEX DELETE Terminal Önizleme" width="100%" />
+  <img src="assets/cli-preview.svg?v=2" alt="OPİFEX DELETE Terminal Önizleme" width="100%" />
 </div>
 
 ## Özellikler
@@ -71,3 +72,11 @@ python opifex_delete.py
 ## Lisans
 
 Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+
+---
+
+<div align="center">
+
+⚡ **[Opifex](https://opifex.com.tr/)** tarafından geliştirildi · Daha fazla proje ve araç için **[opifex.com.tr](https://opifex.com.tr/)** adresini ziyaret edin.
+
+</div>
