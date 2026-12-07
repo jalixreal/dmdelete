@@ -1,13 +1,14 @@
 {
   "name": "dmdelete",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "OPİFEX DELETE - Discord DM Mesaj Silici",
+  "main": "opifex_delete.js",
   "scripts": {
+    "start": "node opifex_delete.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "jalixreal",
+  "license": "MIT",
   "type": "commonjs"
 }

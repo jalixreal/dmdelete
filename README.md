@@ -1,68 +1,73 @@
-# dmdelete (TİER DELETE)
-
-A lightweight **Node.js** and **Python** CLI utility to scan and bulk-delete your own messages in a Discord Direct Message (DM) conversation, with automatic rate-limit handling and confirmation prompts.
-
-> [!WARNING]
-> **Disclaimer — Educational & Personal Cleanup Use Only**
-> Automating a Discord user account ("self-botting") violates [Discord's Terms of Service](https://discord.com/terms) and may result in account restrictions or termination. This repository is provided strictly for educational purposes and personal data cleanup. **Use at your own risk** — the author assumes no responsibility or liability for any consequences resulting from its use.
-
----
-
-## Preview
-
 <div align="center">
-  <img src="./assets/cli-preview.svg" alt="TİER DELETE CLI Preview" width="90%" />
+
+# OPİFEX DELETE
+
+**Discord DM Mesaj Silici (Node.js & Python)**
+
+![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+![Disclaimer](https://img.shields.io/badge/Ama%C3%A7-E%C4%9Fitim%20%26%20Test-8B5CF6?style=for-the-badge)
+
 </div>
 
 ---
 
-## Features
-
-- **Two Implementations Included** — Zero-dependency Node.js (`tier_delete.js`) and Python (`tier_delete.py`).
-- **Automatic Rate-Limit Handling** — Detects HTTP `429` responses and respects Discord's `retry_after` window automatically.
-- **Safe Confirmation Step** — Scans and counts your messages first, then asks for explicit confirmation before deleting anything.
-- **Only Deletes Your Own Messages** — Filters strictly by your authenticated account ID.
-- **Windows Quick Launcher** — Includes `TiER_DELETE.bat` for one-click launch on Windows.
+> [!CAUTION]
+> ### Yasal Uyarı & Sorumluluk Reddi (Disclaimer)
+>
+> - **Bu proje yalnızca eğitim ve araştırma amaçlı (for educational purposes only) geliştirilmiştir.**
+> - Kullanıcı hesaplarını (*user token / selfbot*) üçüncü parti yazılımlarla otomatikleştirmek **Discord Hizmet Şartları'na (Terms of Service - ToS)** açıkça aykırıdır ve **yasaktır**.
+> - Bu aracın Discord üzerinde kullanılması hesabınızın uyarılmasına, kısıtlanmasına veya **kalıcı olarak kapatılmasına (ban/termination)** yol açabilir.
+> - Yazılımın kullanımından doğabilecek her türlü risk ve yasal/hesap sorumluluğu **tamamen kullanıcıya aittir**. Geliştirici hiçbir şekilde sorumluluk kabul etmez.
+> - **Token Güvenliği:** Hesap tokenlerinizi asla başkalarıyla paylaşmayın ve herkese açık (*public*) GitHub depolarına yüklemeyin.
 
 ---
 
-## Usage
+## Önizleme
 
-### Option 1 — Node.js (Recommended, Zero Dependencies)
+<div align="center">
+  <img src="assets/cli-preview.svg" alt="OPİFEX DELETE Terminal Önizleme" width="100%" />
+</div>
 
-Requires **Node.js 18+**.
+## Özellikler
+
+- **Toplu DM Mesaj Silme:** Belirttiğiniz kullanıcı ID'si ile olan DM kanalındaki yalnızca **kendi gönderdiğiniz** mesajları tarar ve siler.
+- **Otomatik Rate-Limit Yönetimi:** Discord `429 Too Many Requests` yanıtlarında `retry_after` süresini otomatik bekler.
+- **Onay Adımı & Canlı Sayaç:** Silme başlamadan önce bulunan mesaj sayısını gösterip onay ister; işlem sırasında canlı ilerleme ve özet sunar.
+- **Bağımlılıksız Node.js Sürümü:** Yerleşik `https` ve `readline` modülleriyle `npm install` gerekmeden çalışır.
+
+## Dosya Yapısı
+
+| Dosya | Açıklama |
+| :--- | :--- |
+| `opifex_delete.js` | Node.js sürümü (ek paket gerektirmez) |
+| `opifex_delete.py` | Python sürümü (`requests`) |
+| `OPIFEX_DELETE.bat` | Windows için tek tıkla Node.js başlatıcı |
+| `assets/cli-preview.svg` | Terminal önizleme görseli |
+| `package.json` | Proje bilgileri ve `npm start` betiği |
+| `requirements.txt` | Python bağımlılık listesi |
+
+## Kurulum & Çalıştırma
+
+### Node.js Sürümü (Önerilen)
+
+- **Gereksinim:** Node.js v18 veya üzeri
+- Windows'ta `OPIFEX_DELETE.bat` dosyasına çift tıklayabilir veya terminalden çalıştırabilirsiniz:
 
 ```bash
-node tier_delete.js
+node opifex_delete.js
 ```
 
-Or on Windows, simply double-click `TiER_DELETE.bat`.
+### Python Sürümü
 
-### Option 2 — Python
-
-Requires **Python 3.8+** and `requests`.
+- **Gereksinim:** Python 3.8+ ve `requests`
 
 ```bash
 pip install -r requirements.txt
-python tier_delete.py
+python opifex_delete.py
 ```
 
----
+## Lisans
 
-## Project Structure
-
-```text
-dmdelete/
-├── tier_delete.js      # Zero-dependency Node.js CLI
-├── tier_delete.py      # Python CLI (uses requests)
-├── TiER_DELETE.bat     # Windows quick launcher (runs tier_delete.js)
-├── package.json        # Node.js package metadata
-├── requirements.txt    # Python dependencies
-└── .gitignore
-```
-
----
-
-<div align="center">
-  <sub>Built by <a href="https://github.com/jalixreal">Jalix</a> · <strong>Opifex Technologies</strong></sub>
-</div>
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
